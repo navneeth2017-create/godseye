@@ -1,7 +1,7 @@
 # God's View for Jarvis
 
-This is [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) by Bilawal Sidhu (MIT, see `LICENSE`),
-copied at upstream commit `423ca3c` for Nav's Jarvis. It is the live 3D globe: aircraft, ships, satellites,
+This is the upstream God's Eye View tree (MIT, see `LICENSE`), copied at upstream commit `423ca3c` for
+Nav's Jarvis. It is the live 3D globe: aircraft, ships, satellites,
 earthquakes, fires, public cameras, traffic, and the weather layers — rain radar, satellite clouds, lightning
 density, wind (GFS/ECMWF) and NHC cyclone advisories, none of which needs a key.
 

@@ -134,7 +134,7 @@ export function celestrakProxy() {
       // descriptive User-Agent with a contact point.
       headers: {
         'User-Agent':
-          'gods-eye-view-celestrak-proxy/1.0 (+https://github.com/bilawalsidhu/gods-eye-view)',
+          'gods-eye-view-celestrak-proxy/1.0 (+https://github.com/navneeth2017-create/godseye)',
       },
     });
     if (!res.ok) {
